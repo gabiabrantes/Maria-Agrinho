@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável - Agrinho 2026</title>
+    <!-- Google Fonts para tipografia premium -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* --- CONFIGURAÇÕES GERAIS E PALETA DE CORES ---
+           Rosa Claro Primário: #FDF4F5
+           Rosa Secundário/Fundo: #FAF0F2
+           Rosa Escuro/Texto Destaque: #8A4F58
+           Dourado Clássico: #D4AF37
+           Dourado Suave: #C5A059
+           Branco Puro: #FFFFFF
+           Texto Principal: #2F2426
+        --------------------------------------------- */
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #FDF4F5;
+            color: #2F2426;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Cormorant+Garamond', serif;
+            color: #8A4F58;
+            font-weight: 700;
+        }
+
+        /* --- HEADER & NAVEGAÇÃO --- */
+        header {
+            background-color: rgba(255, 255, 255, 0.95);
+            border-bottom: 2px solid rgba(212, 175, 55, 0.3);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(138, 79, 88, 0.05);
+            backdrop-filter: blur(10px);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #D4AF37, #C5A059);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(212, 175, 55, 0.3);
+        }
+
+        .logo-text {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            background: linear-gradient(135deg, #8A4F58 30%, #D4AF37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #8A4F58;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            position: relative;
+            padding: 5px 0;
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: #D4AF37;
+            transition: width 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #D4AF37;
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            background: linear-gradient(135deg, #FDF4F5 0%, #FAF0F2 50%, #FFFFFF 100%);
+            padding: 100px 20px;
+            position: relative;
+            text-align: center;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.08) 0%, transparent 70%);
+            top: -50px;
+            right: -50px;
+            pointer-events: none;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(138, 79, 88, 0.05) 0%, transparent 70%);
+            bottom: -100px;
+            left: -100px;
+            pointer-events: none;
+        }
+
+        .hero-tag {
+            display: inline-block;
+            background-color: rgba(212, 175, 55, 0.1);
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            color: #C5A059;
+            padding: 6px 18px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            line-height: 1.2;
+            max-width: 900px;
+            margin: 0 auto 20px auto;
+            color: #8A4F58;
+        }
+
+        .hero h1 span {
+            display: block;
+            font-size: 2rem;
+            font-style: italic;
+            color: #C5A059;
+            font-weight: 400;
+            margin-top: 10px;
+        }
+
+        .hero-subtitle {
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto 35px auto;
+            color: #615053;
+            font-weight: 300;
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 30px;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .btn-gold {
+            background: linear-gradient(135deg, #D4AF37, #C5A059);
+            color: white;
+            border: none;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.25);
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: #8A4F58;
+            border: 2px solid #8A4F58;
+        }
+
+        .btn-outline:hover {
+            background-color: #8A4F58;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* --- SEÇÃO: O PROGRAMA AGRINHO --- */
+        .agrinho-section {
+            padding: 80px 20px;
+            background-color: #FFFFFF;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        @media (max-width: 768px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+            .hero h1 span {
+                font-size: 1.5rem;
+            }
+        }
+
+        .section-header {
+            margin-bottom: 40px;
+        }
+
+        .section-header .tag {
+            color: #D4AF37;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .section-header h2 {
+            font-size: 2.8rem;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, #D4AF37, transparent);
+        }
+
+        .text-block p {
+            margin-bottom: 20px;
+            font-size: 1rem;
+            color: #4F4042;
+            text-align: justify;
+        }
+
+        .accent-box {
+            background-color: #FDF4F5;
+            border-left: 4px solid #D4AF37;
+            padding: 25px;
+            border-radius: 0 12px 12px 0;
+            margin-top: 30px;
+            box-shadow: 3px 3px 15px rgba(138, 79, 88, 0.03);
+        }
+
+        .accent-box p {
+            margin: 0;
+            font-style: italic;
+            color: #8A4F58;
+            font-weight: 500;
+        }
+
+        /* --- STATS / INFOGRÁFICOS (DADOS REAIS EMBRAPA/MAPA) --- */
+        .stats-section {
+            background: linear-gradient(135deg, #FAF0F2 0%, #FDF4F5 100%);
+            padding: 80px 20px;
+            border-top: 1px solid rgba(212, 175, 55, 0.15);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .stat-card {
+            background-color: #FFFFFF;
+            border-radius: 15px;
+            padding: 35px 25px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(138, 79, 88, 0.04);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #D4AF37, #8A4F58);
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(138, 79, 88, 0.08);
+        }
+
+        .stat-num {
+            font-family: 'Cormorant+Garamond', serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: #D4AF37;
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+
+        .stat-card h3 {
+            font-size: 1.1rem;
+            color: #8A4F58;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .stat-card p {
+            font-size: 0.88rem;
+            color: #615053;
+        }
+
+        .stat-source {
+            display: inline-block;
+            margin-top: 15px;
+            font-size: 0.75rem;
+            background-color: #FDF4F5;
+            color: #8A4F58;
+            padding: 3px 10px;
+            border-radius: 30px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        /* --- OS PILARES DO AGRO SUSTENTÁVEL --- */
+        .pillars-section {
+            padding: 80px 20px;
+            background-color: #FFFFFF;
+        }
+
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .pillar-card {
+            background-color: #FFFFFF;
+            border: 1px solid rgba(138, 79, 88, 0.1);
+            border-radius: 12px;
+            padding: 30px;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .pillar-card:hover {
+            border-color: #D4AF37;
+            box-shadow: 0 10px 25px rgba(212, 175, 55, 0.1);
+            transform: translateY(-3px);
+        }
+
+        .pillar-icon {
+            width: 50px;
+            height: 50px;
+            background-color: #FDF4F5;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #D4AF37;
+            margin-bottom: 20px;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .pillar-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+            color: #8A4F58;
+        }
+
+        .pillar-card p {
+            font-size: 0.9rem;
+            color: #4F4042;
+        }
+
+        /* --- GUIA DOS GUARDIÕES DO CAMPO (ÓRGÃOS DO GOVERNO) --- */
+        .guardians-section {
+            background-color: #FDF4F5;
+            padding: 80px 20px;
+            border-top: 1px solid rgba(212, 175, 55, 0.15);
+        }
+
+        .guardians-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 992px) {
+            .guardians-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .guardian-col h3 {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-bottom: 2px solid rgba(212, 175, 55, 0.2);
+            padding-bottom: 10px;
+        }
+
+        .guardian-item {
+            background-color: #FFFFFF;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            box-shadow: 0 4px 15px rgba(138, 79, 88, 0.02);
+            transition: all 0.3s ease;
+        }
+
+        .guardian-item:hover {
+            border-left: 4px solid #D4AF37;
+            transform: translateX(5px);
+        }
+
+        .guardian-item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .guardian-name {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #8A4F58;
+        }
+
+        .guardian-badge {
+            background: linear-gradient(135deg, #D4AF37, #C5A059);
+            color: white;
+            font-size: 0.75rem;
+            padding: 3px 10px;
+            border-radius: 30px;
+            font-weight: 700;
+        }
+
+        .guardian-desc {
+            font-size: 0.9rem;
+            color: #4F4042;
+        }
+
+        /* --- SEÇÃO INTERATIVA: CHECKLIST DA CONSCIÊNCIA --- */
+        .action-section {
+            padding: 80px 20px;
+            background-color: #FFFFFF;
+        }
+
+        .action-box {
+            background: linear-gradient(135deg, #FFFFFF 0%, #FAF0F2 100%);
+            border: 2px solid rgba(212, 175, 55, 0.3);
+            border-radius: 20px;
+            padding: 50px 40px;
+            box-shadow: 0 15px 40px rgba(138, 79, 88, 0.05);
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .action-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 35px;
+        }
+
+        @media (max-width: 768px) {
+            .action-grid {
+                grid-template-columns: 1fr;
+            }
+            .action-box {
+                padding: 30px 20px;
+            }
+        }
+
+        .checklist-title {
+            font-size: 1.4rem;
+            color: #8A4F58;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .checklist-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .checkbox-custom {
+            width: 22px;
+            height: 22px;
+            border: 2px solid #D4AF37;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            margin-top: 2px;
+            color: #D4AF37;
+            font-weight: bold;
+            font-size: 0.8rem;
+        }
+
+        .checklist-text h4 {
+            font-size: 1.1rem;
+            color: #2F2426;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .checklist-text p {
+            font-size: 0.85rem;
+            color: #615053;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: #2F2426;
+            color: #FAF0F2;
+            padding: 60px 20px 20px 20px;
+            border-top: 4px solid #D4AF37;
+        }
+
+        .footer-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 40px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        @media (max-width: 768px) {
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .footer-brand h3 {
+            color: #D4AF37;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .footer-brand p {
+            font-size: 0.9rem;
+            color: #C3B4B6;
+            max-width: 350px;
+        }
+
+        .footer-links h4 {
+            color: #FFFFFF;
+            font-size: 1.1rem;
+            font-family: 'Montserrat', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links ul li a {
+            color: #C3B4B6;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links ul li a:hover {
+            color: #D4AF37;
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 20px auto 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.8rem;
+            color: #8C7C7E;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .footer-bottom a {
+            color: #D4AF37;
+            text-decoration: none;
+        }
+
+        /* Elementos Decorativos SVG */
+        .gold-divider {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin: 30px 0;
+        }
+
+        .gold-divider span {
+            display: block;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+            width: 100px;
+        }
+
+        .gold-divider svg {
+            color: #D4AF37;
+            fill: #D4AF37;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAV BAR -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo-area">
+                <div class="logo-icon">A</div>
+                <div class="logo-text">Agrinho 2026</div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#tema">O Tema</a></li>
+                    <li><a href="#dados">Indicadores</a></li>
+                    <li><a href="#pilares">Sustentabilidade</a></li>
+                    <li><a href="#orgaos">Guardiões</a></li>
+                    <li><a href="#checklist">Sua Parte</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-tag">Conscientização & Educação</div>
+        <h1>
+            Agro Forte, Futuro Sustentável
+            <span>O equilíbrio vital entre produção e meio ambiente</span>
+        </h1>
+        <p class="hero-subtitle">
+            Como alimentar uma população em constante crescimento garantindo a preservação, a integridade dos solos e a conservação das nossas águas e florestas.
+        </p>
+        <div class="hero-buttons">
+            <a href="#tema" class="btn btn-gold">Explorar o Tema</a>
+            <a href="#checklist" class="btn btn-outline">Guia de Consciência</a>
+        </div>
+    </section>
+
+    <!-- O TEMA AGRINHO -->
+    <section class="agrinho-section" id="tema">
+        <div class="container">
+            <div class="grid-2">
+                <div class="text-block">
+                    <div class="section-header">
+                        <span class="tag">Iniciativa Educacional</span>
+                        <h2>Cultivando Soluções</h2>
+                    </div>
+                    <p>
+                        O programa <strong>Agrinho 2026</strong> convida toda a sociedade, em especial as mentes brilhantes de nossas escolas, a refletirem sobre um dos maiores desafios do século XXI: <strong>a harmonia entre a força produtiva do campo e a sustentabilidade ambiental.</strong>
+                    </p>
+                    <p>
+                        Ter um "Agro Forte" não significa apenas bater recordes de colheitas, mas sim garantir que essas colheitas ocorram através de processos inteligentes que conservem a biodiversidade, recuperem áreas degradadas e reduzam a pegada de carbono.
+                    </p>
+                    <p>
+                        Com ciência, tecnologia aplicada e o respeito à legislação florestal, o produtor rural brasileiro prova diariamente que o melhor adubo para o futuro é o conhecimento e a preservação.
+                    </p>
+                    <div class="accent-box">
+                        <p>
+                            "O equilíbrio perfeito se constrói quando a tecnologia no campo se une à proteção do rio que corre ao lado da plantação."
+                        </p>
+                    </div>
+                </div>
+                <!-- Gráfico/Ilustração em SVG representando o equilíbrio -->
+                <div style="display: flex; justify-content: center; align-items: center;">
+                    <svg viewBox="0 0 400 400" width="100%" max-width="380px" style="filter: drop-shadow(0 15px 30px rgba(138, 79, 88, 0.08));">
+                        <!-- Circulo de Fundo -->
+                        <circle cx="200" cy="200" r="180" fill="#FFF" stroke="#EAE0E2" stroke-width="2"/>
+                        <circle cx="200" cy="200" r="170" fill="#FAF0F2" opacity="0.5"/>
+                        <!-- Elementos Dourados e Rosas Decorativos -->
+                        <path d="M200,40 C111.6,40 40,111.6 40,200 C40,288.4 111.6,360 200,360" fill="none" stroke="#D4AF37" stroke-width="2" stroke-dasharray="8 4"/>
+                        <path d="M200,40 C288.4,40 360,111.6 360,200 C360,288.4 288.4,360 200,360" fill="none" stroke="#8A4F58" stroke-width="2"/>
+                        <!-- Ícones no centro -->
+                        <!-- Folha (Meio Ambiente) -->
+                        <path d="M150,220 C150,150 200,140 200,140 C200,140 210,190 175,225 C165,235 150,240 150,220 Z" fill="#8A4F58" opacity="0.85"/>
+                        <!-- Planta brotando (Produção) -->
+                        <path d="M250,220 C250,150 200,140 200,140 C200,140 190,190 225,225 C235,235 250,240 250,220 Z" fill="#D4AF37"/>
+                        <!-- Tronco/Base comum -->
+                        <path d="M198,140 L202,140 L202,260 L198,260 Z" fill="#C5A059"/>
+                        <!-- Raízes segurando o globo -->
+                        <path d="M180,260 Q200,280 220,260" fill="none" stroke="#C5A059" stroke-width="3"/>
+                        <circle cx="200" cy="200" r="15" fill="#D4AF37"/>
+                        <path d="M195,200 L205,200 M200,195 L200,205" stroke="#FFF" stroke-width="2"/>
+                        <!-- Texto em Arco -->
+                        <defs>
+                            <path id="textPath" d="M 50,200 A 150,150 0 1,1 350,200" />
+                        </defs>
+                        <text font-family="'Montserrat', sans-serif" font-size="11" font-weight="700" fill="#8A4F58" letter-spacing="1.5">
+                            <textPath href="#textPath" startOffset="50%" text-anchor="middle">
+                                PRODUÇÃO COEXISTE COM PRESERVAÇÃO
+                            </textPath>
+                        </text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS / DADOS OFICIAIS -->
+    <section class="stats-section" id="dados">
+        <div class="container">
+            <div class="section-header" style="text-align: center;">
+                <span class="tag">Ciência e Realidade</span>
+                <h2 style="display: inline-block;">O Brasil em Números</h2>
+                <p style="max-width: 650px; margin: 15px auto 0 auto; color: #615053; font-size: 1rem;">
+                    Dados compilados pela <strong>Embrapa</strong> e pelo <strong>Ministério da Agricultura (MAPA)</strong> revelam o protagonismo do Brasil em alinhar produtividade e cuidado ambiental.
+                </p>
+            </div>
+
+            <div class="stats-grid">
+                <!-- Card 1 -->
+                <div class="stat-card">
+                    <div class="stat-num">66%</div>
+                    <h3>Área Preservada</h3>
+                    <p>Do território nacional é dedicado à vegetação nativa mantida e protegida, integrando florestas públicas e reservas legais dentro de propriedades privadas.</p>
+                    <span class="stat-source">Embrapa Territorial</span>
+                </div>
+                <!-- Card 2 -->
+                <div class="stat-card">
+                    <div class="stat-num">+20%</div>
+                    <h3>Produtividade Verde</h3>
+                    <p>Aumento médio de produtividade alcançado por produtores que adotam manejo sustentável de solo, sem necessidade de expandir a área de plantio.</p>
+                    <span class="stat-source">IBGE / Embrapa</span>
+                </div>
+                <!-- Card 3 -->
+                <div class="stat-card">
+                    <div class="stat-num">ABC+</div>
+                    <h3>Baixo Carbono</h3>
+                    <p>O plano nacional de agricultura de baixa emissão de carbono visa neutralizar milhões de toneladas de CO₂ através de sistemas agrícolas inteligentes.</p>
+                    <span class="stat-source">MAPA / MMA</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OS PILARES DA SUSTENTABILIDADE NO CAMPO -->
+    <section class="pillars-section" id="pilares">
+        <div class="container">
+            <div class="section-header" style="text-align: center;">
+                <span class="tag">Como Funciona na Prática?</span>
+                <h2 style="display: inline-block;">As Chaves do Sucesso Sustentável</h2>
+                <p style="max-width: 600px; margin: 15px auto 0 auto; color: #615053;">
+                    Descubra as principais práticas tecnológicas indicadas pela Embrapa que garantem a força do agro sem esgotar a natureza.
+                </p>
+            </div>
+
+            <div class="pillars-grid">
+                <!-- Pilar 1 -->
+                <div class="pillar-card">
+                    <div class="pillar-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h3>Plantio Direto</h3>
+                    <p>Cultivo sobre a palhada da colheita anterior. Protege o solo contra erosões causadas pela chuva, mantém a umidade natural da terra e reduz consideravelmente a necessidade de água.</p>
+                </div>
+                <!-- Pilar 2 -->
+                <div class="pillar-card">
+                    <div class="pillar-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z"/><path d="M12 6V12L16 14"/></svg>
+                    </div>
+                    <h3>Sistema ILPF</h3>
+                    <p>Integração Lavoura-Pecuária-Floresta. Consiste em consorciar árvores, pasto e grãos na mesma área. Otimiza o espaço, cria sombra para os animais e captura carbono de forma natural.</p>
+                </div>
+                <!-- Pilar 3 -->
+                <div class="pillar-card">
+                    <div class="pillar-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                    </div>
+                    <h3>Fixação de Nitrogênio</h3>
+                    <p>Uso de bactérias benéficas naturais (inoculantes) que capturam o nitrogênio do ar e o transferem para as plantas. Dispensa o uso de fertilizantes químicos altamente poluentes.</p>
+                </div>
+                <!-- Pilar 4 -->
+                <div class="pillar-card">
+                    <div class="pillar-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+                    </div>
+                    <h3>Defensivos Biológicos</h3>
+                    <p>Uso de inimigos naturais (insetos úteis e fungos do bem) para combater as pragas agrícolas. Substitui produtos químicos pesados, protegendo polinizadores como as abelhas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OS GUARDIÕES DO CAMPO (ÓRGÃOS REGULADORES) -->
+    <section class="guardians-section" id="orgaos">
+        <div class="container">
+            <div class="section-header" style="text-align: center;">
+                <span class="tag">Poder Público e Controle</span>
+                <h2 style="display: inline-block;">Os Guardiões do Desenvolvimento Equilibrado</h2>
+                <p style="max-width: 600px; margin: 15px auto 0 auto; color: #615053;">
+                    Quatro grandes pilares governamentais trabalham juntos para garantir o cumprimento das leis, o avanço tecnológico e a proteção de nossas riquezas naturais.
+                </p>
+            </div>
+
+            <div class="guardians-container">
+                <!-- Lado Agro -->
+                <div class="guardian-col">
+                    <h3>
+                        <span style="color: #D4AF37;">🌾</span> Fomento e Tecnologia
+                    </h3>
+                    
+                    <div class="guardian-item">
+                        <div class="guardian-item-header">
+                            <span class="guardian-name">MAPA</span>
+                            <span class="guardian-badge">Ministério</span>
+                        </div>
+                        <p class="guardian-desc">
+                            O <strong>Ministério da Agricultura e Pecuária</strong> é responsável por criar políticas de incentivo (como o Plano ABC+), fornecer crédito verde para produtores sustentáveis e fiscalizar a sanidade da produção.
+                        </p>
+                    </div>
+
+                    <div class="guardian-item">
+                        <div class="guardian-item-header">
+                            <span class="guardian-name">EMBRAPA</span>
+                            <span class="guardian-badge">Pesquisa</span>
+                        </div>
+                        <p class="guardian-desc">
+                            A <strong>Empresa Brasileira de Pesquisa Agropecuária</strong> desenvolve a inteligência científica por trás do campo. Cria técnicas para produzir mais comida utilizando menos espaço, insumos e água.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Lado Meio Ambiente -->
+                <div class="guardian-col">
+                    <h3>
+                        <span style="color: #8A4F58;">🍃</span> Preservação e Fiscalização
+                    </h3>
+
+                    <div class="guardian-item">
+                        <div class="guardian-item-header">
+                            <span class="guardian-name">MMA / SFB</span>
+                            <span class="guardian-badge">Políticas</span>
+                        </div>
+                        <p class="guardian-desc">
+                            O <strong>Ministério do Meio Ambiente</strong> desenha as estratégias de combate às mudanças do clima. Junto ao Serviço Florestal, gerencia o Cadastro Ambiental Rural (CAR), garantindo que as fazendas reservem espaço para a mata nativa.
+                        </p>
+                    </div>
+
+                    <div class="guardian-item">
+                        <div class="guardian-item-header">
+                            <span class="guardian-name">IBAMA</span>
+                            <span class="guardian-badge">Fiscalização</span>
+                        </div>
+                        <p class="guardian-desc">
+                            O <strong>Ibama</strong> atua na linha de frente combatendo o desmatamento ilegal, as queimadas não autorizadas e o uso de agrotóxicos proibidos, punindo severamente quem desrespeita o equilíbrio ecológico.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHECKLIST INTERATIVO DE AWARENESS -->
+    <section class="action-section" id="checklist">
+        <div class="container">
+            <div class="action-box">
+                <div class="section-header" style="text-align: center;">
+                    <span class="tag">Atitude Cidadã</span>
+                    <h2 style="display: inline-block;">Semeando Consciência</h2>
+                    <p style="max-width: 600px; margin: 15px auto 0 auto; color: #615053;">
+                        A busca pelo equilíbrio ecológico não está restrita aos produtores rurais. Como cidadãos e estudantes, nós também podemos fazer a diferença.
+                    </p>
+                </div>
+
+                <div class="gold-divider">
+                    <span></span>
+                    <svg width="18" height="18" viewBox="0 0 24 24"><path d="M12 2L2 22h20L12 2z"/></svg>
+                    <span></span>
+                </div>
+
+                <div class="action-grid">
+                    <div>
+                        <div class="checklist-title">O que o Produtor Rural Deve Fazer:</div>
+                        
+                        <div class="checklist-item">
+                            <div class="checkbox-custom">✓</div>
+                            <div class="checklist-text">
+                                <h4>Proteger as APP</h4>
+                                <p>Cuidar rigorosamente das Áreas de Preservação Permanente (como margens de rios e encostas de morros).</p>
+                            </div>
+                        </div>
+
+                        <div class="checklist-item">
+                            <div class="checkbox-custom">✓</div>
+                            <div class="checklist-text">
+                                <h4>Manter o solo coberto</h4>
+                                <p>Evitar deixar a terra exposta ao sol e chuva, prevenindo a perda irreparável de nutrientes minerais.</p>
+                            </div>
+                        </div>
+
+                        <div class="checklist-item">
+                            <div class="checkbox-custom">✓</div>
+                            <div class="checklist-text">
+                                <h4>Regularizar o CAR</h4>
+                                <p>Manter o Cadastro Ambiental Rural atualizado para provar a conformidade com o Código Florestal brasileiro.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="checklist-title">O que Nós (Sociedade) Podemos Fazer:</div>
+                        
+                        <div class="checklist-item">
+                            <div class="checkbox-custom">✓</div>
+                            <div class="checklist-text">
+                                <h4>Consumo Consciente</h4>
+                                <p>Dar preferência a alimentos de marcas que comprovem práticas sustentáveis e rastreabilidade da produção.</p>
+                            </div>
+                        </div>
+
+                        <div class="checklist-item">
+                            <div class="checkbox-custom">✓</div>
+                            <div class="checklist-text">
+                                <h4>Combate ao Desperdício</h4>
+                                <p>Cerca de 30% dos alimentos produzidos vão para o lixo. Valorizar a comida é também valorizar a água usada para plantá-la.</p>
+                            </div>
+                        </div>
+
+                        <div class="checklist-item">
+                            <div class="checkbox-custom">✓</div>
+                            <div class="checklist-text">
+                                <h4>Multiplicar a Educação</h4>
+                                <p>Participar de campanhas como o Agrinho, levando ideias de preservação para os amigos, família e comunidade.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>Agrinho 2026</h3>
+                <p>Educação, tecnologia e respeito à terra. Uma iniciativa dedicada a aproximar a nova geração do futuro sustentável do nosso agronegócio.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Temas Relacionados</h4>
+                <ul>
+                    <li><a href="#tema">O Agrinho</a></li>
+                    <li><a href="#dados">Dados Governamentais</a></li>
+                    <li><a href="#pilares">Sustentabilidade Rural</a></li>
+                    <li><a href="#orgaos">Legislação e Ciência</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Fontes Confiáveis</h4>
+                <ul>
+                    <li><a href="https://www.embrapa.br" target="_blank" rel="noopener">Portal Embrapa</a></li>
+                    <li><a href="https://www.gov.br/agricultura" target="_blank" rel="noopener">MAPA</a></li>
+                    <li><a href="https://www.gov.br/mma" target="_blank" rel="noopener">Meio Ambiente (MMA)</a></li>
+                    <li><a href="https://www.gov.br/ibama" target="_blank" rel="noopener">IBAMA</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Agrinho Brasil. Inspirado no tema oficial do agronegócio e conservação nacional.</p>
+            <p>Desenvolvido com carinho para educação ambiental escolar.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
